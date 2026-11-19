@@ -640,7 +640,7 @@ function exportBaseCsv() {
     csvDec(r.lv, 2), csvDec(r.lf, 1), csvDec(r.vv, 2), csvDec(r.vf, 1), csvDec(r.tv, 2), csvDec(r.tf, 1),
     csvDec(r.ppv, 2), csvDec(r.domFreq, 1), csvDec(r.air, 1), csvConf(r, crit),
   ]);
-  downloadCsv(head, lines, "sismografia_base");
+  downloadCsv(head, lines, "ENX-BD-SISMO_base");
 }
 
 /* Botão "voltar ao topo": aparece após rolar a página para baixo. */

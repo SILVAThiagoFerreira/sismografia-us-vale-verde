@@ -14,4 +14,7 @@ https://silvathiagoferreira.github.io/sismografia-us-vale-verde/
   — atualiza a cada acesso, sem servidor nem build.
 
 ## Fonte de dados
-Google Sheet da US Vale Verde (3084 eventos, jul/2020–jun/2026).
+Base **ENX-BD-SISMO** (Google Sheets, aba "Sismografia") da US Vale Verde:
+3025 eventos após deduplicação, jul/2020–nov/2026.
+A planilha é substituída no Drive (mesmo ID); o site não lê arquivos locais.
+"Exportar base de dados" gera `ENX-BD-SISMO_base_AAAAMMDD.csv`.
