@@ -1664,7 +1664,7 @@ const LAMINAS = {
     canvas: "lamina-vib", subId: "vib-sub", noteId: "vib-note",
     metric: "ppv", decimals: 2, subLabel: "Resultante (PVS) média (mm/s) por tipo de evento",
     // Blocos e regularizações não geram vibração: ficam de fora da lâmina de PPV.
-    types: ["Produção", "Ruído da comunidade", "Pré-corte"],
+    types: ["Produção", "Pré-corte"],
     note: (split) => `Barra rosa: campanha completa; ${split}. ` +
       `Blocos e regularizações não geram vibração e foram excluídos.`,
   },
